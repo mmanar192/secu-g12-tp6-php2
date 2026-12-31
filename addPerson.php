@@ -1,6 +1,6 @@
 
-<?php
-session_start();
+<?php 
+session_start(); //lancer une session slide 125
   $new_person = [
         'nom' => $_POST['nom'],
         'prenom' => $_POST['prenom'],

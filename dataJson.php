@@ -1,7 +1,7 @@
 <?php
- session_start();
+ session_start(); //lancer une session slide 125
 
-   $json = json_encode([
+   $json = json_encode([ //creation du json slide 132
     "data" => array_values($_SESSION['persons']),
     "lignes" => $_SESSION['lignes'] ,
     "points" => $_SESSION['points']

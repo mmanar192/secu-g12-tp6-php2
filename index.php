@@ -1,7 +1,7 @@
 <?php
-  session_start();
+  session_start();   //lancer une session slide 125
   if (!isset($_SESSION['persons'])) {
-   $_SESSION['persons']=[
+   $_SESSION['persons']=[    //stoquer dans la session slide 125
            ['nom'=>'Nom1','prenom'=>'Prenom1','points'=> 5],
            ['nom'=>'Nom2','prenom'=>'Prenom2','points'=> 5],
            ['nom'=>'Nom3','prenom'=>'Prenom3','points'=> 5]

@@ -7,7 +7,7 @@
     <title>Document</title>
 </head>
 <body>
-    <form class="form_group" action="deletePerson.php" method="POST"> 
+    <form class="form_group" action="deletePerson.php" method="POST">  <!--methode post slide 91-->
                <label class="form_label"> ID:</label>
                <input id="form_ID" type="number"  class="form_field" name="id">
                <button id="delete_btn" type="submit" > Supprimer </button>

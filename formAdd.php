@@ -7,8 +7,9 @@
     <title>Document</title>
 </head>
 <body>
-     <form id="form_container" action="addPerson.php" method="POST">
-            <div class="form_group"> 
+  
+     <form id="form_container" action="addPerson.php" method="POST">    <!--post methode slide 91-->           
+       <div class="form_group"> 
                <label class="form_label"> Nom:</label>
                <input id="form_nom" type="text"  class="form_field" name="nom">
             </div>
