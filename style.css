@@ -1,0 +1,109 @@
+
+  th{
+    background-color: #1688D4 ;
+}
+
+
+#table_container{ 
+    border: 1px grey solid ; 
+    width: 70% ;
+    margin: auto;
+    font-style:  Calibri ;
+    
+}
+
+table{
+width:100%;
+margin-bottom:0.25%;
+}
+
+.col_text{
+    width: 32%;
+}
+.col_number{
+    width:12% ;
+}
+.col_check{
+    width:12%;
+}
+
+#container_summary{
+    border: 1px grey solid ;
+    display:flex ;
+    justify-content: space-between;
+    width:100%;
+    background-color: #C4C9CF;
+    margin: auto;
+    
+}
+
+#p1,#p3{
+    padding:1%;
+    margin:0;
+    margin-left: 1%;
+    margin-right:5%;
+}
+
+#container_btn{
+    display:flex ;
+    justify-content: end;
+    margin:auto;
+
+}
+
+#add_btn{
+  background-color: #35B86B ;
+  color:aliceblue;
+  padding:1% ;
+  margin:8px;
+  margin-left:0;
+  border: 0;
+  justify-content: flex-end;
+}
+
+#console_btn{
+ background-color:#C4A000;
+ color:aliceblue;
+  padding:1% ;
+  margin:8px;
+  margin-left:0;
+  border: 0;
+  justify-content: flex-end;
+}
+
+#delete_btn{
+ background-color: red ;
+ color:aliceblue;
+  padding:1% ;
+  margin:8px;
+  margin-left:0;
+  border: 0;
+  justify-content: flex-end;
+  
+}
+#annul_btn{
+ background-color: #6565de ;
+ color:aliceblue;
+  padding:1% ;
+  margin:8px;
+  margin-left:0;
+  border: 0;
+  justify-content: flex-end;
+  
+}
+#retour_btn{
+ background-color: #6565de ;
+ color:aliceblue;
+  padding:1% ;
+  margin:8px;
+  margin-left:0;
+  border: 0;
+  justify-content: flex-end;
+  
+}
+
+.form_group{
+    
+    margin: 0;    
+    margin-left: 1%;
+}
